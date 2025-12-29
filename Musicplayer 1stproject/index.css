@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+Body {
+  background: url("b.jpg");
+  background-size: contain;
+}
+
+.navbar ul {
+  display: flex;
+  list-style-type: none;
+  height: 50px;
+  background-color: black;
+  align-items: center;
+  font-family: "Roboto Slab", serif;
+}
+
+.navbar ul li {
+  color: white;
+  padding: 7px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.nav-option:hover {
+  color: black;
+  cursor: pointer;
+  background-color: beige;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 45px;
+  margin-right: 10px;
+}
+
+.song-container {
+  border: 3px solid sandybrown;
+  display: block;
+  margin: 5% auto;
+  width: 50%;
+  border-radius: 30px;
+  background-color: bisque;
+}
+
+.songs-list {
+  margin: 35px 0px;
+}
+
+.playlist h1 {
+  display: block;
+  margin: auto;
+  width: 30%;
+}
+
+.songs {
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(163, 174, 174);
+  color: black;
+  height: 52px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  width: 97%;
+  margin: 10px;
+}
+
+.songs img {
+  height: 45px;
+  width: 40px;
+  margin: 10px 12px;
+  border-radius: 10px;
+}
+
+.songname {
+  font-size: 1.2rem;
+}
+
+
+
+.bottom {
+  position: sticky;
+  background-color: rgb(138, 75, 96);
+  height: 100px;
+  bottom: 0px;
+  margin-bottom: 0%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: bisque;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border-radius: 10px;
+}
+
+
+ 
+.icons{
+  margin-top: 5px;
+}
+
+.fas,
+.far {
+  cursor: pointer;
+}
